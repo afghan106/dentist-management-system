@@ -1,0 +1,211 @@
+{
+  "CCD4-8981-BFB7-8FDA-9CFC-ADEA": {
+    "keyHash": "625faa3fbbc3d2bd9d6ee7678d04cc5339cb33dc68d9b58451853d60046e226a",
+    "data": {
+      "app": "dentist-management",
+      "version": 1,
+      "exportedAt": "2026-12-03T10:29:50.098Z",
+      "tables": {
+        "doctors": [
+          {
+            "id": 1,
+            "name": "Dr. Demo",
+            "specialization": "General Dentist",
+            "phone": "0700000000",
+            "active": 1,
+            "created_at": "2026-12-03 10:29:46"
+          }
+        ],
+        "patients": [
+          {
+            "id": 1,
+            "name": "Demo Patient One",
+            "phone": "0700111222",
+            "age": 28,
+            "gender": "Male",
+            "address": "Kabul",
+            "notes": "No allergies",
+            "created_at": "2026-12-03 10:29:46"
+          },
+          {
+            "id": 2,
+            "name": "Demo Patient Two",
+            "phone": "0700333444",
+            "age": 35,
+            "gender": "Female",
+            "address": "Kabul",
+            "notes": "",
+            "created_at": "2026-12-03 10:29:46"
+          },
+          {
+            "id": 3,
+            "name": "Flow Patient",
+            "phone": "0700111000",
+            "age": null,
+            "gender": "",
+            "address": "",
+            "notes": "",
+            "created_at": "2026-12-03 10:29:49"
+          }
+        ],
+        "treatments": [
+          {
+            "id": 1,
+            "name": "Dental Checkup",
+            "price": 20,
+            "active": 1
+          },
+          {
+            "id": 2,
+            "name": "Cleaning & Polish",
+            "price": 50,
+            "active": 1
+          },
+          {
+            "id": 3,
+            "name": "X-Ray",
+            "price": 15,
+            "active": 1
+          },
+          {
+            "id": 4,
+            "name": "Filling",
+            "price": 80,
+            "active": 1
+          },
+          {
+            "id": 5,
+            "name": "Root Canal",
+            "price": 250,
+            "active": 1
+          },
+          {
+            "id": 6,
+            "name": "Tooth Extraction",
+            "price": 60,
+            "active": 1
+          },
+          {
+            "id": 7,
+            "name": "Crown",
+            "price": 300,
+            "active": 1
+          },
+          {
+            "id": 8,
+            "name": "Braces Visit",
+            "price": 150,
+            "active": 1
+          },
+          {
+            "id": 9,
+            "name": "Teeth Whitening",
+            "price": 120,
+            "active": 1
+          },
+          {
+            "id": 10,
+            "name": "Implant",
+            "price": 800,
+            "active": 1
+          }
+        ],
+        "appointments": [
+          {
+            "id": 1,
+            "patient_id": 1,
+            "doctor_id": 1,
+            "treatment_id": 2,
+            "appt_date": "2026-12-03",
+            "appt_time": "09:30",
+            "status": "scheduled",
+            "notes": "",
+            "created_at": "2026-12-03 10:29:46"
+          },
+          {
+            "id": 2,
+            "patient_id": 2,
+            "doctor_id": 1,
+            "treatment_id": 2,
+            "appt_date": "2026-12-03",
+            "appt_time": "10:30",
+            "status": "scheduled",
+            "notes": "",
+            "created_at": "2026-12-03 10:29:46"
+          },
+          {
+            "id": 3,
+            "patient_id": 3,
+            "doctor_id": 1,
+            "treatment_id": 4,
+            "appt_date": "2026-12-03",
+            "appt_time": "13:00",
+            "status": "done",
+            "notes": "",
+            "created_at": "2026-12-03 10:29:49"
+          }
+        ],
+        "visits": [
+          {
+            "id": 1,
+            "patient_id": 2,
+            "doctor_id": 1,
+            "treatment_id": 2,
+            "appointment_id": null,
+            "tooth": "",
+            "description": "Cleaning & Polish",
+            "cost": 50,
+            "visit_date": "2026-12-03",
+            "created_at": "2026-12-03 10:29:46"
+          },
+          {
+            "id": 2,
+            "patient_id": 3,
+            "doctor_id": 1,
+            "treatment_id": 4,
+            "appointment_id": 3,
+            "tooth": "",
+            "description": "",
+            "cost": 80,
+            "visit_date": "2026-12-03",
+            "created_at": "2026-12-03 10:29:49"
+          }
+        ],
+        "payments": [
+          {
+            "id": 1,
+            "patient_id": 2,
+            "visit_id": 1,
+            "amount": 30,
+            "method": "cash",
+            "paid_date": "2026-12-03",
+            "note": "",
+            "created_at": "2026-12-03 10:29:46"
+          },
+          {
+            "id": 2,
+            "patient_id": 3,
+            "visit_id": null,
+            "amount": 80,
+            "method": "cash",
+            "paid_date": "2026-12-03",
+            "note": "",
+            "created_at": "2026-12-03 10:29:49"
+          }
+        ],
+        "expenses": [
+          {
+            "id": 1,
+            "title": "Clinic rent",
+            "category": "Rent",
+            "amount": 200,
+            "expense_date": "2026-12-03",
+            "note": "",
+            "created_at": "2026-12-03 10:29:49"
+          }
+        ]
+      }
+    },
+    "updatedAt": "2026-12-03T10:29:50.117Z"
+  }
+}

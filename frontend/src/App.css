@@ -1,0 +1,78 @@
+:root {
+  --dental: #0e7c86;
+  --dental-dark: #0a5c63;
+  --sidebar-bg: #0d2b2e;
+}
+
+body { background: #f2f6f7; }
+
+.sidebar {
+  background: var(--sidebar-bg);
+  min-height: 100vh;
+  color: #d7e8ea;
+}
+.sidebar .brand { color: #fff; font-weight: 700; font-size: 1.15rem; }
+.sidebar .nav-link {
+  color: #c4dde0;
+  border-radius: 8px;
+  margin-bottom: 4px;
+  cursor: pointer;
+}
+.sidebar .nav-link:hover { background: rgba(255, 255, 255, 0.08); color: #fff; }
+.sidebar .nav-link.active { background: var(--dental); color: #fff; }
+
+.btn-dental { background: var(--dental); border-color: var(--dental); color: #fff; }
+.btn-dental:hover { background: var(--dental-dark); border-color: var(--dental-dark); color: #fff; }
+
+.stat-card { border: none; border-radius: 14px; box-shadow: 0 1px 4px rgba(13, 43, 46, 0.08); }
+.stat-card .stat-value { font-size: 1.6rem; font-weight: 700; color: var(--sidebar-bg); }
+.stat-card .stat-label { color: #6b8286; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.04em; }
+
+.card { border: none; border-radius: 14px; box-shadow: 0 1px 4px rgba(13, 43, 46, 0.08); }
+
+.clickable-row { cursor: pointer; }
+.clickable-row:hover { background: #eef7f8; }
+
+.balance-due { color: #b02a37; font-weight: 700; }
+.balance-clear { color: #1e7d46; font-weight: 600; }
+
+.modal-backdrop-soft { background: rgba(13, 43, 46, 0.5); }
+
+.bar-track { background: #e6eeee; border-radius: 6px; height: 14px; overflow: hidden; }
+.bar-fill { background: var(--dental); height: 100%; border-radius: 6px; }
+
+.login-wrap {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0d2b2e, #0e7c86);
+  padding: 16px;
+}
+.login-card { width: 100%; max-width: 380px; border-radius: 18px; }
+
+@media (max-width: 767px) {
+  .sidebar { min-height: auto; }
+}
+
+/* ---------- Dark theme ---------- */
+html[data-bs-theme="dark"] body { background: #0f1719; }
+html[data-bs-theme="dark"] .stat-card .stat-value { color: #e8f4f5; }
+html[data-bs-theme="dark"] .stat-card .stat-label { color: #8fb0b5; }
+html[data-bs-theme="dark"] .card { box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45); }
+html[data-bs-theme="dark"] .clickable-row:hover { background: #17323a; }
+html[data-bs-theme="dark"] .bar-track { background: #23404a; }
+html[data-bs-theme="dark"] .login-card { background: #16282c; color: #e8f4f5; }
+
+/* ---------- Printing the patient statement ---------- */
+@media print {
+  body * { visibility: hidden; }
+  #statement-print, #statement-print * { visibility: visible; }
+  #statement-print {
+    position: absolute;
+    inset: 0;
+    padding: 24px;
+    color: #000;
+    background: #fff;
+  }
+}
